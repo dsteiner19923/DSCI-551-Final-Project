@@ -1,6 +1,6 @@
 # NCAA Division I Men's Basketball Database
 
-Daniel Steiner | DSCI 551 Final Project
+DSCI 551 Final Project: Daniel Steiner
 
 This project uses MySQL and an interactive Jupyter notebook to explore NCAA tournament results, conference performance, and team rankings. The database contains seven tables built from eight CSV files in Kaggle's March Machine Learning Mania 2026 dataset.
 
@@ -26,29 +26,23 @@ This project uses MySQL and an interactive Jupyter notebook to explore NCAA tour
 4. Run `SQL/#3_Validation.sql` to compare the loaded row counts with the expected counts below. Each table should show "pass".
 5. Run `SQL/#4_DB_size.sql` to view the size of each table/index in MB.
 
-The first loader loads teams, seasons, tournament seeds, and games. The second loads conferences, team memberships, and rankings. Rankings may take several minutes to load.
+The first loader loads teams, seasons, tournament seeds, and games. The second loads conferences, team memberships, and rankings.
 
 The loaders combine regular-season and tournament results into one games table, preserve tournament seed codes while extracting numeric seeds, and convert fields to their SQL data types.
 
 The validation script checks row counts. Primary keys, foreign keys, and CHECK constraints enforce the rules defined in the schema during loading.
 
-## Run the application
-
-From the project folder:
-
-```bash
-jupyter notebook
-```
+## Running the application
 
 Open `notebooks/NCAA_Database_Demo.ipynb`, run the cells in order, and enter your MySQL password. Use the dropdowns and Run query buttons to explore:
 
-- Tournament upset rates
-- Conference tournament records
-- Team ranking history
-- Pre-tournament rankings and outcomes
-- Ranking disagreement across systems
-- Biggest ranking movers
-- Conference ranking strength
+1. Tournament upset rates
+2. Conference tournament records
+3. Team ranking history
+4. Pre-tournament rankings and outcomes
+5. Ranking disagreement across systems
+6. Biggest ranking movers
+7. Conference ranking strength
 
 Run the index-comparison buttons to compare access counts and execution times. After running the comparisons, run the final Save results cell and save the notebook to retain the outputs.
 
